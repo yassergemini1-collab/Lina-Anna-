@@ -1,0 +1,6 @@
+{
+  "name": "Lina Anna - Haute Couture & Studios",
+  "description": "Ultra-luxury fashion platform showcasing haute couture, aesthetic styling consulting, professional campaign photography, and ateliers in Kiev, Dublin, and Saint-Pétersbourg.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
